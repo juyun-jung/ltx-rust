@@ -1,0 +1,24 @@
+[package]
+name = "ltx_rust"
+version = "0.1.0"
+edition = "2024"
+description = "Pure-Rust MLX runtime for LTX-2.5 Distilled (video + synchronized audio) on Apple Silicon"
+license = "Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+mlx-rs = { version = "0.34.0", default-features = false, features = ["safetensors"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+
+[profile.release]
+debug = false
+
+[features]
+default = ["metal"]
+metal = ["mlx-rs/metal", "mlx-rs/accelerate"]
+
+[[bin]]
+name = "ltx-gen"
+path = "src/bin/ltx_gen.rs"

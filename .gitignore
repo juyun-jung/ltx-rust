@@ -1,0 +1,10 @@
+/target/
+*.safetensors
+*.mp4
+*.wav
+*.png
+*.gif
+.DS_Store
+*.bak*
+prompt.txt
+neg_prompt.txt
