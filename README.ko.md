@@ -152,7 +152,9 @@ LTX_DIFF_VAE_TILE_S4=128 LTX_DIFF_VAE_TILE_T4=16 ./target/release/ltx-gen --vide
 | `--preview-dir`, `--out-dir`, `-o` | 실시간 TAEHV GIF 프리뷰, PNG 시퀀스, MP4 출력 |
 | `--save-latent`, `--decode-latent` | Stage-2 비디오 latent 저장/로드 |
 
-## 실측 벤치마크 (Apple Silicon)
+## 실측 벤치마크 (Apple M3 Pro, 18 GB 통합 메모리)
+
+*아래의 모든 실측 소요 시간 및 메모리 수치는 **Apple M3 Pro (18 GB 통합 메모리)** 환경에서 측정했습니다.*
 
 ### 전체 I2V 실측 (`1600×896 · 121프레임 @ 24fps`, 기본 `light` 디코더)
 실행 옵션: `--keep-blocks-s1 12 --keep-blocks-s2 5 --stage1-steps 5 --sampler-s1 res_2s --sampler-s2 dpmpp_2m -W 1600 -H 896 -n 121 --fps 24 --stage2-start-sigma 0.85 --image-strength 1.0 --no-refine-audio`.  

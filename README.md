@@ -152,7 +152,9 @@ LTX_DIFF_VAE_TILE_S4=128 LTX_DIFF_VAE_TILE_T4=16 ./target/release/ltx-gen --vide
 | `--preview-dir`, `--out-dir`, `-o` | Live TAEHV GIF preview, PNG frame dump, or MP4 output |
 | `--save-latent`, `--decode-latent` | Save/load Stage-2 video latent safetensors |
 
-## Measured Benchmarks (Apple Silicon)
+## Measured Benchmarks (Apple M3 Pro, 18 GB Unified Memory)
+
+*All measured timings and memory figures below were recorded on **Apple M3 Pro with 18 GB unified memory**.*
 
 ### Full End-to-End I2V Run (`1600×896 · 121f @ 24fps`, `light` decoder)
 Command flags: `--keep-blocks-s1 12 --keep-blocks-s2 5 --stage1-steps 5 --sampler-s1 res_2s --sampler-s2 dpmpp_2m -W 1600 -H 896 -n 121 --fps 24 --stage2-start-sigma 0.85 --image-strength 1.0 --no-refine-audio`.  
